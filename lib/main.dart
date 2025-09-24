@@ -1,5 +1,5 @@
 import 'package:feature_bank/config/appTheme.dart';
-import 'package:feature_bank/views/final_view.dart';
+import 'package:feature_bank/views/home_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: ThemeMode.system,
-      home: const FinalView(),
+      home: const HomePage(),
     );
   }
 }
