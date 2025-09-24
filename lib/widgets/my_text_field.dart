@@ -1,0 +1,34 @@
+import 'package:flutter/material.dart';
+
+class MyTextField extends StatelessWidget {
+  final String label;
+  final int maxLines;
+  final int minLines;
+  final Icon? icon;
+  const MyTextField(
+      {super.key,
+      required this.label,
+      this.maxLines = 1,
+      this.minLines = 1,
+      this.icon});
+
+  @override
+  Widget build(BuildContext context) {
+    return TextField(
+      style: const TextStyle(color: Colors.black87),
+      minLines: minLines,
+      maxLines: maxLines,
+      decoration: InputDecoration(
+        suffixIcon: icon ?? const Icon(Icons.person),
+        labelStyle: const TextStyle(color: Colors.black45),
+        labelText: label,
+        focusedBorder: const UnderlineInputBorder(
+          borderSide: BorderSide(color: Colors.black),
+        ),
+        border: const UnderlineInputBorder(
+          borderSide: BorderSide(color: Colors.grey),
+        ),
+      ),
+    );
+  }
+}
